@@ -1,0 +1,588 @@
+▲ Next.js 16.3.1 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.101:3000
+- Environments: .env
+✓ Ready in 8.2s
+✓ Running next.config.ts took 583ms
+
+○ Compiling / ...
+ GET / 200 in 30.4s (next.js: 29.3s, application-code: 1072ms)
+ POST /api/analyze-poster 200 in 35.1s (next.js: 29.4s, application-code: 5.7s)
+ GET / 200 in 211ms (next.js: 10ms, application-code: 201ms)
+ GET / 200 in 240ms (next.js: 8ms, application-code: 232ms)
+ GET / 200 in 785ms (next.js: 237ms, application-code: 549ms)
+ GET / 200 in 416ms (next.js: 308ms, application-code: 108ms)
+ GET / 200 in 3.8s (next.js: 10ms, application-code: 3.8s)
+ GET / 200 in 158ms (next.js: 23ms, application-code: 136ms)
+ GET / 200 in 181ms (next.js: 16ms, application-code: 165ms)
+ GET / 200 in 64ms (next.js: 10ms, application-code: 54ms)
+ GET / 200 in 87ms (next.js: 30ms, application-code: 57ms)
+ GET / 200 in 1217ms (next.js: 12ms, application-code: 1205ms)
+ GET / 200 in 1432ms (next.js: 75ms, application-code: 1358ms)
+ GET / 200 in 654ms (next.js: 8ms, application-code: 646ms)
+ GET / 200 in 362ms (next.js: 234ms, application-code: 128ms)
+ POST /api/analyze-poster 200 in 6.3s (next.js: 2.6s, application-code: 3.7s)
+ GET / 200 in 675ms (next.js: 5ms, application-code: 670ms)
+ GET / 200 in 1177ms (next.js: 299ms, application-code: 878ms)
+ GET / 200 in 1446ms (next.js: 6ms, application-code: 1441ms)
+ GET / 200 in 662ms (next.js: 559ms, application-code: 103ms)
+ POST /api/analyze-poster 200 in 1442ms (next.js: 30ms, application-code: 1412ms)
+ GET / 200 in 615ms (next.js: 6ms, application-code: 609ms)
+ GET / 200 in 168ms (next.js: 4ms, application-code: 163ms)
+ POST /api/analyze-poster 200 in 627ms (next.js: 4ms, application-code: 623ms)
+ POST /api/analyze-poster 200 in 584ms (next.js: 3ms, application-code: 581ms)
+ POST /api/generate-content 200 in 2.6s (next.js: 2.5s, application-code: 82ms)
+ GET / 200 in 1317ms (next.js: 269ms, application-code: 1048ms)
+ GET / 200 in 228ms (next.js: 8ms, application-code: 220ms)
+ GET / 200 in 7.8s (next.js: 4.8s, application-code: 3.0s)
+ GET / 200 in 85ms (next.js: 43ms, application-code: 42ms)
+ POST /api/analyze-poster 200 in 1459ms (next.js: 12ms, application-code: 1446ms)
+ POST /api/analyze-poster 200 in 2.6s (next.js: 6ms, application-code: 2.6s)
+ POST /api/generate-content 200 in 40ms (next.js: 12ms, application-code: 28ms)
+ GET / 200 in 474ms (next.js: 6ms, application-code: 469ms)
+ GET / 200 in 394ms (next.js: 264ms, application-code: 130ms)
+ POST /api/analyze-poster 200 in 1314ms (next.js: 11ms, application-code: 1303ms)
+ POST /api/analyze-poster 200 in 2.4s (next.js: 7ms, application-code: 2.4s)
+ POST /api/generate-content 200 in 58ms (next.js: 20ms, application-code: 38ms)
+ GET / 200 in 1619ms (next.js: 11ms, application-code: 1608ms)
+ GET / 200 in 346ms (next.js: 16ms, application-code: 330ms)
+ GET / 200 in 142ms (next.js: 3ms, application-code: 139ms)
+ GET / 200 in 185ms (next.js: 5ms, application-code: 180ms)
+ GET / 200 in 164ms (next.js: 5ms, application-code: 159ms)
+ GET / 200 in 318ms (next.js: 4ms, application-code: 314ms)
+ GET / 200 in 132ms (next.js: 4ms, application-code: 128ms)
+ GET / 200 in 200ms (next.js: 5ms, application-code: 195ms)
+ GET / 200 in 203ms (next.js: 3ms, application-code: 199ms)
+ GET / 200 in 120ms (next.js: 17ms, application-code: 103ms)
+ GET / 200 in 53ms (next.js: 5ms, application-code: 48ms)
+ GET / 200 in 251ms (next.js: 8ms, application-code: 243ms)
+ GET / 200 in 247ms (next.js: 4ms, application-code: 243ms)
+ GET / 200 in 32ms (next.js: 6ms, application-code: 26ms)
+ GET / 200 in 362ms (next.js: 5ms, application-code: 357ms)
+ GET / 200 in 162ms (next.js: 4ms, application-code: 158ms)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: business-tech | Sources: 4
+[search-news] Found 8 results (75 primary, 19 secondary)
+ POST /api/search-news 200 in 3.5s (next.js: 2.2s, application-code: 1316ms)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: broadcast-news | Sources: 11
+[search-news] Found 8 results (45 primary, 119 secondary)
+ POST /api/search-news 200 in 5.7s (next.js: 7ms, application-code: 5.7s)
+[search-news] Query: "renewable energy solar" | tokens: [renewable, energy, solar] | Category: business-tech | Sources: 4
+[search-news] Found 8 results (83 primary, 9 secondary)
+ POST /api/search-news 200 in 1036ms (next.js: 6ms, application-code: 1031ms)
+[search-news] Query: "Nigerian banking regulation" | tokens: [nigerian, banking, regulation] | Category: financial-corporate | Sources: 5
+ GET / 200 in 1386ms (next.js: 159ms, application-code: 1227ms)
+[search-news] Found 8 results (44 primary, 15 secondary)
+ POST /api/search-news 200 in 3.5s (next.js: 6ms, application-code: 3.5s)
+ GET / 200 in 199ms (next.js: 4ms, application-code: 195ms)
+ GET / 200 in 750ms (next.js: 17ms, application-code: 734ms)
+ GET / 200 in 2.2s (next.js: 21ms, application-code: 2.2s)
+ GET / 200 in 298ms (next.js: 5ms, application-code: 293ms)
+ GET / 200 in 197ms (next.js: 7ms, application-code: 190ms)
+ GET / 200 in 207ms (next.js: 4ms, application-code: 203ms)
+ GET / 200 in 207ms (next.js: 4ms, application-code: 203ms)
+ GET / 200 in 178ms (next.js: 3ms, application-code: 174ms)
+ GET / 200 in 194ms (next.js: 4ms, application-code: 190ms)
+ GET / 200 in 174ms (next.js: 4ms, application-code: 170ms)
+ GET / 200 in 298ms (next.js: 197ms, application-code: 101ms)
+ GET / 200 in 345ms (next.js: 278ms, application-code: 67ms)
+ GET / 200 in 240ms (next.js: 189ms, application-code: 51ms)
+ GET / 200 in 180ms (next.js: 142ms, application-code: 38ms)
+ GET / 200 in 179ms (next.js: 141ms, application-code: 38ms)
+ GET / 200 in 189ms (next.js: 149ms, application-code: 41ms)
+ GET / 200 in 198ms (next.js: 156ms, application-code: 42ms)
+ GET / 200 in 180ms (next.js: 134ms, application-code: 46ms)
+ GET / 200 in 188ms (next.js: 136ms, application-code: 52ms)
+ GET / 200 in 172ms (next.js: 129ms, application-code: 43ms)
+ GET / 200 in 269ms (next.js: 209ms, application-code: 60ms)
+ GET / 200 in 172ms (next.js: 135ms, application-code: 38ms)
+ GET / 200 in 203ms (next.js: 141ms, application-code: 62ms)
+ GET / 200 in 174ms (next.js: 137ms, application-code: 37ms)
+ GET / 200 in 204ms (next.js: 168ms, application-code: 36ms)
+ GET / 200 in 168ms (next.js: 127ms, application-code: 41ms)
+ GET / 200 in 178ms (next.js: 138ms, application-code: 41ms)
+ GET / 200 in 178ms (next.js: 130ms, application-code: 48ms)
+ GET / 200 in 186ms (next.js: 127ms, application-code: 58ms)
+ GET / 200 in 215ms (next.js: 163ms, application-code: 52ms)
+ GET / 200 in 317ms (next.js: 232ms, application-code: 85ms)
+ GET / 200 in 205ms (next.js: 145ms, application-code: 60ms)
+ GET / 500 in 1152ms (next.js: 8ms, application-code: 1144ms)
+ GET / 500 in 1212ms (next.js: 295ms, application-code: 916ms)
+ GET / 200 in 704ms (next.js: 171ms, application-code: 533ms)
+ GET / 200 in 176ms (next.js: 138ms, application-code: 38ms)
+ GET / 200 in 300ms (next.js: 249ms, application-code: 51ms)
+ GET / 200 in 197ms (next.js: 143ms, application-code: 53ms)
+ GET / 200 in 174ms (next.js: 133ms, application-code: 40ms)
+ GET / 200 in 422ms (next.js: 3ms, application-code: 419ms)
+ GET / 200 in 182ms (next.js: 4ms, application-code: 178ms)
+ GET / 200 in 586ms (next.js: 14ms, application-code: 572ms)
+[search-news] Query: "nollywood revenue that Nigeria government refuse admit" | tokens: [nollywood, revenue, nigeria, government, refuse, admit] | Category: all | Sources: 20
+[search-news] Found 8 results (30 primary, 7 secondary)
+ POST /api/search-news 200 in 11.6s (next.js: 2.8s, application-code: 8.8s)
+[search-news] Query: "peter mbah smart schools , how far so far" | tokens: [peter, mbah, smart, schools, far, far] | Category: all | Sources: 20
+[search-news] Found 8 results (22 primary, 1 secondary)
+ POST /api/search-news 200 in 6.8s (next.js: 322ms, application-code: 6.5s)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 20
+[search-news] Found 10 results (148 primary, 157 secondary)
+ POST /api/search-news 200 in 6.0s (next.js: 3ms, application-code: 6.0s)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 20
+[search-news] Found 10 results (175 primary, 153 secondary)
+ POST /api/search-news 200 in 2.8s (next.js: 4ms, application-code: 2.8s)
+[search-news] Query: "startup funding" | tokens: [startup, funding] | Category: all | Sources: 20
+[search-news] Found 10 results (117 primary, 164 secondary)
+ POST /api/search-news 200 in 2.4s (next.js: 4ms, application-code: 2.4s)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: all | Sources: 20
+[search-news] Found 10 results (190 primary, 234 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 5ms, application-code: 2.3s)
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+[search-news] Found 8 results (118 primary, 158 secondary)
+ POST /api/search-news 200 in 6.2s (next.js: 3ms, application-code: 6.2s)
+[search-news] Query: "start-up funding" | tokens: [start, funding] | Category: all | Sources: 20
+[search-news] Found 8 results (162 primary, 204 secondary)
+ POST /api/search-news 200 in 3.1s (next.js: 3ms, application-code: 3.1s)
+[search-news] Query: "MTN profit" | tokens: [mtn, profit] | Category: all | Sources: 20
+[search-news] Found 8 results (168 primary, 65 secondary)
+ POST /api/search-news 200 in 1781ms (next.js: 4ms, application-code: 1776ms)
+[search-news] Query: "bank licenses" | tokens: [bank, licenses] | Category: all | Sources: 20
+[search-news] Found 8 results (207 primary, 138 secondary)
+ POST /api/search-news 200 in 2.5s (next.js: 5ms, application-code: 2.5s)
+[search-news] Query: "electric vehicles" | tokens: [electric, vehicles] | Category: all | Sources: 20
+[search-news] Found 8 results (133 primary, 123 secondary)
+ POST /api/search-news 200 in 2.5s (next.js: 4ms, application-code: 2.5s)
+[search-news] Query: "youth unemployment" | tokens: [youth, unemployment] | Category: all | Sources: 20
+[search-news] Found 8 results (169 primary, 174 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 7ms, application-code: 2.3s)
+[search-news] Query: "creative industry" | tokens: [creative, industry] | Category: all | Sources: 20
+[search-news] Found 8 results (98 primary, 114 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 5ms, application-code: 2.2s)
+[search-news] Query: "agribusiness investment" | tokens: [agribusiness, investment] | Category: all | Sources: 20
+[search-news] Found 8 results (75 primary, 71 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 3ms, application-code: 2.2s)
+[search-news] Query: "digital payments" | tokens: [digital, payments] | Category: all | Sources: 20
+[search-news] Found 8 results (145 primary, 165 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 7ms, application-code: 2.3s)
+[search-news] Query: "climate finance" | tokens: [climate, finance] | Category: all | Sources: 20
+[search-news] Found 8 results (272 primary, 179 secondary)
+ POST /api/search-news 200 in 2.6s (next.js: 3ms, application-code: 2.6s)
+ GET / 200 in 618ms (next.js: 510ms, application-code: 108ms)
+ GET / 200 in 82ms (next.js: 10ms, application-code: 71ms)
+ GET / 200 in 67ms (next.js: 12ms, application-code: 55ms)
+○ Compiling /api/search-news ...
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 20
+ GET / 200 in 154ms (next.js: 93ms, application-code: 61ms)
+[search-news] Found 10 results (137 primary, 159 secondary)
+ POST /api/search-news 200 in 10.0s (next.js: 3.8s, application-code: 6.2s)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 20
+[search-news] Found 10 results (183 primary, 191 secondary)
+ POST /api/search-news 200 in 2.9s (next.js: 7ms, application-code: 2.9s)
+[search-news] Query: "startup funding" | tokens: [startup, funding] | Category: all | Sources: 20
+[search-news] Found 10 results (139 primary, 205 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 3ms, application-code: 2.3s)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: all | Sources: 20
+[search-news] Found 10 results (172 primary, 240 secondary)
+ POST /api/search-news 200 in 1920ms (next.js: 3ms, application-code: 1916ms)
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+[search-news] Found 8 results (197 primary, 301 secondary)
+ POST /api/search-news 200 in 6.1s (next.js: 4ms, application-code: 6.1s)
+[search-news] Query: "start-up funding" | tokens: [start, funding] | Category: all | Sources: 20
+[search-news] Found 8 results (170 primary, 218 secondary)
+ POST /api/search-news 200 in 3.0s (next.js: 4ms, application-code: 3.0s)
+[search-news] Query: "MTN profit" | tokens: [mtn, profit] | Category: all | Sources: 20
+[search-news] Found 8 results (166 primary, 65 secondary)
+ POST /api/search-news 200 in 3.1s (next.js: 11ms, application-code: 3.1s)
+[search-news] Query: "bank licenses" | tokens: [bank, licenses] | Category: all | Sources: 20
+[search-news] Found 8 results (223 primary, 151 secondary)
+ POST /api/search-news 200 in 2.4s (next.js: 3ms, application-code: 2.4s)
+[search-news] Query: "electric vehicles" | tokens: [electric, vehicles] | Category: all | Sources: 20
+[search-news] Found 8 results (134 primary, 126 secondary)
+ POST /api/search-news 200 in 2.6s (next.js: 4ms, application-code: 2.6s)
+[search-news] Query: "youth unemployment" | tokens: [youth, unemployment] | Category: all | Sources: 20
+[search-news] Found 8 results (175 primary, 183 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 3ms, application-code: 2.2s)
+[search-news] Query: "creative industry" | tokens: [creative, industry] | Category: all | Sources: 20
+[search-news] Found 8 results (96 primary, 114 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 4ms, application-code: 2.3s)
+[search-news] Query: "agribusiness investment" | tokens: [agribusiness, investment] | Category: all | Sources: 20
+[search-news] Found 8 results (127 primary, 102 secondary)
+ POST /api/search-news 200 in 2.1s (next.js: 6ms, application-code: 2.1s)
+[search-news] Query: "digital payments" | tokens: [digital, payments] | Category: all | Sources: 20
+[search-news] Found 8 results (170 primary, 191 secondary)
+ POST /api/search-news 200 in 2.4s (next.js: 6ms, application-code: 2.4s)
+[search-news] Query: "climate finance" | tokens: [climate, finance] | Category: all | Sources: 20
+[search-news] Found 8 results (269 primary, 178 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 5ms, application-code: 2.2s)
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+[search-news] Found 20 results (197 primary, 301 secondary)
+ POST /api/search-news 200 in 6.0s (next.js: 3ms, application-code: 6.0s)
+ GET / 200 in 187ms (next.js: 135ms, application-code: 52ms)
+○ Compiling /_error ...
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+ GET / 500 in 35.4s (next.js: 34.9s, application-code: 455ms)
+ GET / 200 in 1155ms (next.js: 156ms, application-code: 999ms)
+ GET / 200 in 174ms (next.js: 47ms, application-code: 127ms)
+ GET / 200 in 87ms (next.js: 17ms, application-code: 69ms)
+ GET / 200 in 932ms (next.js: 17ms, application-code: 915ms)
+[search-news][debug] top scored:
+  #1 score=11 feed=true t=2 b=2 p=1 | Angélique Kidjo makes history for Africa with star on Hollywood Walk o
+  #2 score=11 feed=false t=2 b=2 p=1 | One of Africa’s best-known subscription startups enters business rescu
+  #3 score=11 feed=false t=2 b=2 p=1 | Equity-Free Grants Boost Funding Opportunities For African Fintech Sta
+  #4 score=11 feed=false t=2 b=2 p=1 | Onuegbu: Thinning early-stage africa startup pipeline big concern - CN
+  #5 score=11 feed=false t=2 b=2 p=1 | African startups drive growth in emerging deep-tech sector - CNBC Afri
+  #6 score=11 feed=false t=2 b=2 p=1 | Danish TechBBQ secures grant to connect Nordic investors with African 
+  #7 score=11 feed=false t=2 b=2 p=1 | Africa: The Big Deal: 37 Start-ups recorded $135mn in funding via $100
+  #8 score=11 feed=false t=2 b=2 p=1 | Onuegbu: Africa to cross $1bn in start-up funding in H1'26 - CNBC Afri
+  #9 score=11 feed=false t=2 b=2 p=1 | Africa start-up funding up 27% y/y to $600mn - CNBC Africa
+  #10 score=11 feed=false t=2 b=2 p=1 | Africa The Big Deal: 22 start-ups in Africa raised $151mn in funding v
+  #11 score=11 feed=false t=2 b=2 p=1 | The end of the mega-round: Why African startups are pivoting to privat
+  #12 score=11 feed=false t=2 b=2 p=1 | 12 Agtech startups in Africa that have raised over $50 million in fund
+  #13 score=11 feed=false t=2 b=2 p=1 | Africa startup funding rebounds in February, but six companies capture
+  #14 score=11 feed=false t=2 b=2 p=1 | US, UK, China, and other investors are turning to this African country
+  #15 score=11 feed=false t=2 b=2 p=1 | South Africa’s richest woman is launching a VC fund to stop local AI s
+[search-news] Found 20 results (196 primary, 302 secondary)
+ POST /api/search-news 200 in 21.7s (next.js: 14.5s, application-code: 7.2s)
+ GET / 200 in 719ms (next.js: 620ms, application-code: 100ms)
+ GET / 200 in 152ms (next.js: 38ms, application-code: 114ms)
+ GET / 200 in 216ms (next.js: 60ms, application-code: 156ms)
+ GET / 200 in 100ms (next.js: 13ms, application-code: 87ms)
+ GET / 200 in 91ms (next.js: 20ms, application-code: 71ms)
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+ GET / 200 in 141ms (next.js: 80ms, application-code: 61ms)
+[search-news] Found 20 results (194 primary, 296 secondary)
+ POST /api/search-news 200 in 9.3s (next.js: 1309ms, application-code: 8.0s)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 20
+[search-news] Found 10 results (136 primary, 156 secondary)
+ POST /api/search-news 200 in 6.7s (next.js: 4ms, application-code: 6.7s)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 20
+[search-news] Found 10 results (181 primary, 192 secondary)
+ POST /api/search-news 200 in 3.3s (next.js: 6ms, application-code: 3.3s)
+[search-news] Query: "startup funding" | tokens: [startup, funding] | Category: all | Sources: 20
+[search-news] Found 10 results (139 primary, 205 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 5ms, application-code: 2.2s)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: all | Sources: 20
+[search-news] Found 10 results (171 primary, 240 secondary)
+ POST /api/search-news 200 in 2.1s (next.js: 8ms, application-code: 2.1s)
+[search-news] Query: "African startups" | tokens: [african, startups] | Category: all | Sources: 20
+[search-news] Found 8 results (194 primary, 296 secondary)
+ POST /api/search-news 200 in 3.4s (next.js: 3ms, application-code: 3.4s)
+[search-news] Query: "start-up funding" | tokens: [start, funding] | Category: all | Sources: 20
+[search-news] Found 8 results (170 primary, 217 secondary)
+ POST /api/search-news 200 in 2.8s (next.js: 6ms, application-code: 2.7s)
+[search-news] Query: "MTN profit" | tokens: [mtn, profit] | Category: all | Sources: 20
+[search-news] Found 8 results (166 primary, 64 secondary)
+ POST /api/search-news 200 in 1787ms (next.js: 4ms, application-code: 1783ms)
+[search-news] Query: "bank licenses" | tokens: [bank, licenses] | Category: all | Sources: 20
+[search-news] Found 8 results (217 primary, 149 secondary)
+ POST /api/search-news 200 in 2.7s (next.js: 5ms, application-code: 2.7s)
+[search-news] Query: "electric vehicles" | tokens: [electric, vehicles] | Category: all | Sources: 20
+[search-news] Found 8 results (140 primary, 126 secondary)
+ POST /api/search-news 200 in 3.5s (next.js: 9ms, application-code: 3.4s)
+[search-news] Query: "youth unemployment" | tokens: [youth, unemployment] | Category: all | Sources: 20
+[search-news] Found 8 results (165 primary, 175 secondary)
+ POST /api/search-news 200 in 2.3s (next.js: 5ms, application-code: 2.3s)
+[search-news] Query: "creative industry" | tokens: [creative, industry] | Category: all | Sources: 20
+[search-news] Found 8 results (96 primary, 114 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 4ms, application-code: 2.2s)
+[search-news] Query: "agribusiness investment" | tokens: [agribusiness, investment] | Category: all | Sources: 20
+[search-news] Found 8 results (72 primary, 72 secondary)
+ POST /api/search-news 200 in 2.5s (next.js: 5ms, application-code: 2.5s)
+[search-news] Query: "digital payments" | tokens: [digital, payments] | Category: all | Sources: 20
+[search-news] Found 8 results (168 primary, 185 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 5ms, application-code: 2.2s)
+[search-news] Query: "climate finance" | tokens: [climate, finance] | Category: all | Sources: 20
+[search-news] Found 8 results (266 primary, 181 secondary)
+ POST /api/search-news 200 in 3.1s (next.js: 6ms, application-code: 3.1s)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 20
+[search-news] Found 10 results (136 primary, 156 secondary)
+ POST /api/search-news 200 in 8.3s (next.js: 6ms, application-code: 8.3s)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 20
+ POST /api/search-news 200 in 94ms (next.js: 11ms, application-code: 83ms)
+[search-news] Found 10 results (181 primary, 192 secondary)
+ GET / 200 in 820ms (next.js: 656ms, application-code: 163ms)
+ GET / 200 in 550ms (next.js: 314ms, application-code: 236ms)
+ GET / 200 in 450ms (next.js: 246ms, application-code: 204ms)
+ GET / 200 in 214ms (next.js: 153ms, application-code: 61ms)
+ GET / 200 in 1601ms (next.js: 1553ms, application-code: 49ms)
+ GET / 200 in 247ms (next.js: 147ms, application-code: 101ms)
+ GET / 200 in 231ms (next.js: 161ms, application-code: 70ms)
+ GET / 200 in 220ms (next.js: 124ms, application-code: 96ms)
+ GET / 200 in 65ms (next.js: 13ms, application-code: 53ms)
+ GET / 200 in 178ms (next.js: 34ms, application-code: 145ms)
+ GET / 200 in 165ms (next.js: 19ms, application-code: 146ms)
+ GET / 200 in 92ms (next.js: 21ms, application-code: 71ms)
+ GET / 200 in 517ms (next.js: 323ms, application-code: 195ms)
+ GET / 200 in 330ms (next.js: 258ms, application-code: 72ms)
+ GET / 200 in 147ms (next.js: 93ms, application-code: 54ms)
+ GET / 200 in 559ms (next.js: 299ms, application-code: 259ms)
+ GET / 200 in 168ms (next.js: 120ms, application-code: 48ms)
+ GET / 200 in 152ms (next.js: 106ms, application-code: 46ms)
+ GET / 200 in 140ms (next.js: 90ms, application-code: 50ms)
+ GET / 200 in 103ms (next.js: 65ms, application-code: 38ms)
+ GET / 200 in 121ms (next.js: 87ms, application-code: 34ms)
+ GET / 200 in 155ms (next.js: 105ms, application-code: 50ms)
+ GET / 200 in 47ms (next.js: 8ms, application-code: 39ms)
+ GET / 200 in 115ms (next.js: 69ms, application-code: 45ms)
+ GET / 200 in 1314ms (next.js: 6ms, application-code: 1309ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: social-trends | Sources: 22
+ GET / 200 in 146ms (next.js: 66ms, application-code: 80ms)
+[search-news] Found 0 results (0 primary, 0 secondary)
+ POST /api/search-news 200 in 4.1s (next.js: 2.3s, application-code: 1862ms)
+ GET / 200 in 286ms (next.js: 242ms, application-code: 44ms)
+ GET / 200 in 36ms (next.js: 5ms, application-code: 30ms)
+ GET / 200 in 49ms (next.js: 11ms, application-code: 39ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: social-trends | Sources: 22
+ GET / 200 in 147ms (next.js: 82ms, application-code: 65ms)
+[search-news] Found 8 results (122 primary, 211 secondary)
+ POST /api/search-news 200 in 4.2s (next.js: 1664ms, application-code: 2.5s)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 42
+[search-news] Found 10 results (168 primary, 292 secondary)
+ POST /api/search-news 200 in 6.8s (next.js: 3ms, application-code: 6.8s)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 42
+[search-news] Found 10 results (251 primary, 359 secondary)
+ POST /api/search-news 200 in 8.0s (next.js: 4ms, application-code: 8.0s)
+[search-news] Query: "startup funding" | tokens: [startup, funding] | Category: all | Sources: 42
+[search-news] Found 10 results (201 primary, 367 secondary)
+ POST /api/search-news 200 in 6.1s (next.js: 5ms, application-code: 6.1s)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: all | Sources: 42
+[search-news] Found 10 results (183 primary, 350 secondary)
+ POST /api/search-news 200 in 3.9s (next.js: 5ms, application-code: 3.9s)
+[search-news] Query: "Kenya mobile money" | tokens: [kenya, mobile, money] | Category: all | Sources: 42
+[search-news] Found 10 results (168 primary, 292 secondary)
+ POST /api/search-news 200 in 1704ms (next.js: 3ms, application-code: 1701ms)
+[search-news] Query: "elections Nigeria 2027" | tokens: [elections, nigeria] | Category: all | Sources: 42
+[search-news] Found 10 results (252 primary, 359 secondary)
+ POST /api/search-news 200 in 1926ms (next.js: 3ms, application-code: 1923ms)
+[search-news] Query: "startup funding" | tokens: [startup, funding] | Category: all | Sources: 42
+[search-news] Found 10 results (201 primary, 367 secondary)
+ POST /api/search-news 200 in 1397ms (next.js: 8ms, application-code: 1389ms)
+[search-news] Query: "cocoa prices Ghana" | tokens: [cocoa, prices, ghana] | Category: all | Sources: 42
+[search-news] Found 10 results (183 primary, 350 secondary)
+ POST /api/search-news 200 in 1453ms (next.js: 4ms, application-code: 1449ms)
+ GET / 200 in 563ms (next.js: 4ms, application-code: 559ms)
+[search-news] Query: "The Oil Discovery in Oloibiri _Inspiration:_ The discovery of oil in Oloibiri in 1956 brought both opportunities and challenges to the region. _Story Idea:_ "The Oil Curse" - Explore the impact of oil discovery on a small community and the struggles they face in balancing economic growth with environmental sustainability." | tokens: [oil, discovery, oloibiri, inspiration, discovery, oil, oloibiri, brought, both, opportunities, challenges, region, story, idea, oil, curse, explore, impact, oil, discovery, small, community, struggles, face, balancing, economic, growth, environmental, sustainability] | Category: all | Sources: 42
+[search-news] Found 7 results (7 primary, 0 secondary)
+ POST /api/search-news 200 in 6.6s (next.js: 350ms, application-code: 6.3s)
+[search-news] Query: "The Oil Discovery in Oloibiri in nigeri  "The Oil Curse" - Explore the impact of oil discovery on a small community and the struggles they face in balancing economic growth with environmental sustainability in nigeria" | tokens: [oil, discovery, oloibiri, nigeri, oil, curse, explore, impact, oil, discovery, small, community, struggles, face, balancing, economic, growth, environmental, sustainability, nigeria] | Category: all | Sources: 42
+[search-news] Found 8 results (8 primary, 0 secondary)
+ POST /api/search-news 200 in 6.6s (next.js: 454ms, application-code: 6.1s)
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 42
+[search-news] Found 8 results (6 primary, 15 secondary)
+ POST /api/search-news 200 in 7.0s (next.js: 68ms, application-code: 6.9s)
+[search-news] Query: "history of the Nigerian civil war" | tokens: [history, nigerian, civil, war] | Category: all | Sources: 42
+[search-news] Found 8 results (126 primary, 182 secondary)
+ POST /api/search-news 200 in 7.1s (next.js: 5ms, application-code: 7.1s)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 42
+[search-news] Found 8 results (171 primary, 131 secondary)
+ POST /api/search-news 200 in 4.3s (next.js: 22ms, application-code: 4.3s)
+[search-news] Query: "apartheid history South Africa" | tokens: [apartheid, history, south, africa] | Category: all | Sources: 42
+[search-news] Found 8 results (168 primary, 410 secondary)
+ POST /api/search-news 200 in 3.1s (next.js: 5ms, application-code: 3.1s)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 42
+[search-news] Found 8 results (11 primary, 59 secondary)
+ POST /api/search-news 200 in 3.2s (next.js: 5ms, application-code: 3.2s)
+[search-news] Query: "African independence history" | tokens: [african, independence, history] | Category: all | Sources: 42
+[search-news] Found 8 results (219 primary, 216 secondary)
+ POST /api/search-news 200 in 3.2s (next.js: 8ms, application-code: 3.2s)
+ GET / 200 in 587ms (next.js: 495ms, application-code: 91ms)
+ GET / 200 in 74ms (next.js: 13ms, application-code: 61ms)
+ GET / 200 in 53ms (next.js: 13ms, application-code: 40ms)
+ GET / 200 in 83ms (next.js: 15ms, application-code: 68ms)
+ GET / 200 in 55ms (next.js: 10ms, application-code: 45ms)
+ GET / 200 in 334ms (next.js: 255ms, application-code: 79ms)
+ GET / 200 in 78ms (next.js: 16ms, application-code: 62ms)
+ GET / 200 in 49ms (next.js: 8ms, application-code: 42ms)
+○ Compiling /api/search-news ...
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 50
+ GET / 200 in 167ms (next.js: 78ms, application-code: 90ms)
+[search-news] Found 6 results (10 primary, 58 secondary)
+ POST /api/search-news 200 in 10.1s (next.js: 5.8s, application-code: 4.4s)
+[search-news] Query: "history of the Nigerian civil war" | tokens: [history, nigerian, civil, war] | Category: all | Sources: 50
+[search-news] Found 6 results (201 primary, 377 secondary)
+ POST /api/search-news 200 in 3.0s (next.js: 5ms, application-code: 3.0s)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 50
+[search-news] Found 6 results (262 primary, 332 secondary)
+ POST /api/search-news 200 in 3.0s (next.js: 5ms, application-code: 3.0s)
+[search-news] Query: "apartheid history South Africa" | tokens: [apartheid, history, south, africa] | Category: all | Sources: 50
+[search-news] Found 6 results (246 primary, 554 secondary)
+ POST /api/search-news 200 in 3.3s (next.js: 4ms, application-code: 3.2s)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 50
+[search-news] Found 6 results (60 primary, 83 secondary)
+ POST /api/search-news 200 in 3.3s (next.js: 12ms, application-code: 3.3s)
+[search-news] Query: "African independence history" | tokens: [african, independence, history] | Category: all | Sources: 50
+[search-news] Found 6 results (290 primary, 411 secondary)
+ POST /api/search-news 200 in 10.3s (next.js: 10ms, application-code: 10.3s)
+[search-news] Query: "history of the Niger Delta" | tokens: [history, niger, delta] | Category: all | Sources: 50
+[search-news] Found 6 results (134 primary, 392 secondary)
+ POST /api/search-news 200 in 8.7s (next.js: 6ms, application-code: 8.7s)
+[search-news] Query: "Nigeria 1960 independence" | tokens: [nigeria, independence] | Category: all | Sources: 50
+[search-news] Found 6 results (181 primary, 383 secondary)
+ POST /api/search-news 200 in 8.6s (next.js: 3ms, application-code: 8.6s)
+ GET / 200 in 227ms (next.js: 175ms, application-code: 52ms)
+ GET / 200 in 319ms (next.js: 272ms, application-code: 47ms)
+ GET / 200 in 74ms (next.js: 11ms, application-code: 63ms)
+ GET / 200 in 77ms (next.js: 7ms, application-code: 70ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: all | Sources: 42
+ GET / 200 in 190ms (next.js: 108ms, application-code: 82ms)
+[search-news] Found 5 results (265 primary, 441 secondary)
+ POST /api/search-news 200 in 6.2s (next.js: 2.9s, application-code: 3.4s)
+[search-news] Query: "marketing campaign Nigeria" | tokens: [marketing, campaign, nigeria] | Category: marketing-advertising | Sources: 2
+[search-news] Found 5 results (0 primary, 7 secondary)
+ POST /api/search-news 200 in 413ms (next.js: 4ms, application-code: 409ms)
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 50
+[search-news] Found 5 results (10 primary, 58 secondary)
+ POST /api/search-news 200 in 3.7s (next.js: 5ms, application-code: 3.7s)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 50
+[search-news] Found 5 results (261 primary, 331 secondary)
+ POST /api/search-news 200 in 3.0s (next.js: 4ms, application-code: 3.0s)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 50
+[search-news] Found 5 results (60 primary, 83 secondary)
+ POST /api/search-news 200 in 2.7s (next.js: 4ms, application-code: 2.7s)
+[search-news] Query: "Dangote refinery progress" | tokens: [dangote, refinery, progress] | Category: all | Sources: 42
+[search-news] Found 5 results (143 primary, 66 secondary)
+ POST /api/search-news 200 in 2.4s (next.js: 70ms, application-code: 2.3s)
+ GET / 200 in 95ms (next.js: 56ms, application-code: 39ms)
+ GET / 200 in 80ms (next.js: 53ms, application-code: 26ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: all | Sources: 42
+[search-news] Found 5 results (165 primary, 132 secondary)
+ POST /api/search-news 200 in 1506ms (next.js: 9ms, application-code: 1497ms)
+[search-news] Query: "marketing campaign Nigeria" | tokens: [marketing, campaign, nigeria] | Category: marketing-advertising | Sources: 2
+[search-news] Found 5 results (0 primary, 7 secondary)
+ POST /api/search-news 200 in 362ms (next.js: 4ms, application-code: 358ms)
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 50
+[search-news] Found 5 results (6 primary, 0 secondary)
+ POST /api/search-news 200 in 7.3s (next.js: 4ms, application-code: 7.3s)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 50
+[search-news] Found 5 results (60 primary, 71 secondary)
+ POST /api/search-news 200 in 5.8s (next.js: 5ms, application-code: 5.8s)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 50
+[search-news] Found 5 results (9 primary, 0 secondary)
+ POST /api/search-news 200 in 5.4s (next.js: 1948ms, application-code: 3.4s)
+[search-news] Query: "Dangote refinery progress" | tokens: [dangote, refinery, progress] | Category: all | Sources: 42
+[search-news] Found 5 results (101 primary, 7 secondary)
+ POST /api/search-news 200 in 627ms (next.js: 7ms, application-code: 620ms)
+ GET / 200 in 176ms (next.js: 133ms, application-code: 43ms)
+ GET / 200 in 138ms (next.js: 98ms, application-code: 40ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: all | Sources: 42
+[search-news] Found 5 results (164 primary, 133 secondary)
+ POST /api/search-news 200 in 7.1s (next.js: 8ms, application-code: 7.1s)
+[search-news] Query: "marketing campaign Nigeria" | tokens: [marketing, campaign, nigeria] | Category: marketing-advertising | Sources: 2
+[search-news] Found 5 results (0 primary, 7 secondary)
+ POST /api/search-news 200 in 809ms (next.js: 3ms, application-code: 805ms)
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 50
+[search-news] Found 5 results (4 primary, 43 secondary)
+ POST /api/search-news 200 in 3.7s (next.js: 8ms, application-code: 3.7s)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 50
+[search-news] Found 5 results (41 primary, 200 secondary)
+ POST /api/search-news 200 in 1042ms (next.js: 5ms, application-code: 1037ms)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 50
+[search-news] Found 5 results (1 primary, 26 secondary)
+ POST /api/search-news 200 in 828ms (next.js: 5ms, application-code: 823ms)
+[search-news] Query: "Dangote refinery progress" | tokens: [dangote, refinery, progress] | Category: all | Sources: 42
+[search-news] Found 5 results (96 primary, 7 secondary)
+ POST /api/search-news 200 in 1227ms (next.js: 5ms, application-code: 1223ms)
+ GET / 200 in 772ms (next.js: 471ms, application-code: 301ms)
+[search-news] Query: "African startup funding" | tokens: [african, startup, funding] | Category: all | Sources: 42
+[search-news] Found 5 results (164 primary, 121 secondary)
+ POST /api/search-news 200 in 2.8s (next.js: 14ms, application-code: 2.7s)
+[search-news] Query: "marketing campaign Nigeria" | tokens: [marketing, campaign, nigeria] | Category: marketing-advertising | Sources: 2
+[search-news] Found 5 results (0 primary, 7 secondary)
+ POST /api/search-news 200 in 407ms (next.js: 4ms, application-code: 403ms)
+[search-news] Query: "Oloibiri oil discovery 1956" | tokens: [oloibiri, oil, discovery] | Category: all | Sources: 50
+[search-news] Found 5 results (4 primary, 43 secondary)
+ POST /api/search-news 200 in 1332ms (next.js: 14ms, application-code: 1318ms)
+[search-news] Query: "history of Lagos" | tokens: [history, lagos] | Category: all | Sources: 50
+[search-news] Found 5 results (41 primary, 200 secondary)
+ POST /api/search-news 200 in 682ms (next.js: 6ms, application-code: 676ms)
+[search-news] Query: "Berlin Conference 1884 Africa" | tokens: [berlin, conference, africa] | Category: all | Sources: 50
+[search-news] Found 5 results (49 primary, 26 secondary)
+ POST /api/search-news 200 in 2.1s (next.js: 4ms, application-code: 2.1s)
+[search-news] Query: "Dangote refinery progress" | tokens: [dangote, refinery, progress] | Category: all | Sources: 42
+[search-news] Found 5 results (96 primary, 7 secondary)
+ POST /api/search-news 200 in 2.2s (next.js: 6ms, application-code: 2.2s)
+ GET / 200 in 714ms (next.js: 6ms, application-code: 707ms)
+○ Compiling /api/read-article ...
+ POST /api/read-article 200 in 11.3s (next.js: 10.0s, application-code: 1309ms)
+ POST /api/read-article 200 in 772ms (next.js: 4ms, application-code: 768ms)
+ GET / 200 in 743ms (next.js: 80ms, application-code: 664ms)
+[search-news] Query: "The Oil Discovery in Oloibiri in nigeri  "The Oil Curse" - Explore the impact of oil discovery on a small community and the struggles they face in balancing economic growth with environmental sustainability in nigeria" | tokens: [oil, discovery, oloibiri, nigeri, oil, curse, explore, impact, oil, discovery, small, community, struggles, face, balancing, economic, growth, environmental, sustainability, nigeria] | Category: all | Sources: 50
+[search-news] Found 5 results (5 primary, 0 secondary)
+ POST /api/search-news 200 in 3.4s (next.js: 19ms, application-code: 3.4s)
+ GET / 200 in 341ms (next.js: 253ms, application-code: 88ms)
+ GET / 200 in 231ms (next.js: 179ms, application-code: 52ms)
+ GET / 200 in 169ms (next.js: 119ms, application-code: 50ms)
+ GET / 200 in 130ms (next.js: 89ms, application-code: 41ms)
+ GET / 200 in 225ms (next.js: 164ms, application-code: 61ms)
+ GET / 200 in 115ms (next.js: 79ms, application-code: 36ms)
+ GET / 200 in 116ms (next.js: 76ms, application-code: 40ms)
+ GET / 200 in 118ms (next.js: 68ms, application-code: 50ms)
+ GET / 200 in 145ms (next.js: 90ms, application-code: 55ms)
+○ Compiling /api/search-news ...
+[search-news] Query: "afrobeats music culture" | tokens: [afrobeats, music, culture] | Category: all | Sources: 46
+ GET / 200 in 1898ms (next.js: 1817ms, application-code: 80ms)
+[search-news] Found 5 results (54 primary, 26 secondary)
+ POST /api/search-news 200 in 34.8s (next.js: 31.0s, application-code: 3.8s)
+[search-news] Query: "African fashion design" | tokens: [african, fashion, design] | Category: all | Sources: 46
+[search-news] Found 5 results (131 primary, 50 secondary)
+ POST /api/search-news 200 in 1470ms (next.js: 8ms, application-code: 1462ms)
+[search-news] Query: "history of apartheid" | tokens: [history, apartheid] | Category: all | Sources: 58
+[search-news] Found 5 results (54 primary, 70 secondary)
+ POST /api/search-news 200 in 4.5s (next.js: 1152ms, application-code: 3.4s)
+[search-news] Query: "East African literature history" | tokens: [east, african, literature, history] | Category: all | Sources: 58
+[search-news] Found 5 results (52 primary, 52 secondary)
+ POST /api/search-news 200 in 1641ms (next.js: 288ms, application-code: 1353ms)
+[search-news] Query: "Angola colonial history" | tokens: [angola, colonial, history] | Category: all | Sources: 58
+[search-news] Found 5 results (57 primary, 72 secondary)
+ POST /api/search-news 200 in 4.1s (next.js: 2.3s, application-code: 1809ms)
+[search-news] Query: "African architecture innovation" | tokens: [african, architecture, innovation] | Category: all | Sources: 46
+[search-news] Found 5 results (129 primary, 21 secondary)
+ POST /api/search-news 200 in 7.0s (next.js: 5ms, application-code: 7.0s)
+ GET / 200 in 382ms (next.js: 330ms, application-code: 53ms)
+ GET / 200 in 39ms (next.js: 7ms, application-code: 31ms)
+ GET / 200 in 56ms (next.js: 6ms, application-code: 49ms)
+ GET / 200 in 58ms (next.js: 9ms, application-code: 49ms)
+ GET / 200 in 53ms (next.js: 9ms, application-code: 44ms)
+[search-news] Query: "afrobeats music culture" | tokens: [afrobeats, music, culture] | Category: all | Sources: 46
+ GET / 200 in 245ms (next.js: 144ms, application-code: 100ms)
+[search-news] Found 5 results (65 primary, 2 secondary)
+ POST /api/search-news 200 in 4.2s (next.js: 2.7s, application-code: 1421ms)
+[search-news] Query: "African fashion design" | tokens: [african, fashion, design] | Category: all | Sources: 46
+[search-news] Found 5 results (215 primary, 38 secondary)
+ POST /api/search-news 200 in 989ms (next.js: 7ms, application-code: 982ms)
+[search-news] Query: "history of apartheid" | tokens: [history, apartheid] | Category: all | Sources: 58
+[search-news] Found 5 results (54 primary, 70 secondary)
+ POST /api/search-news 200 in 1233ms (next.js: 7ms, application-code: 1226ms)
+[search-news] Query: "East African literature history" | tokens: [east, african, literature, history] | Category: all | Sources: 58
+[search-news] Found 5 results (52 primary, 73 secondary)
+ POST /api/search-news 200 in 1503ms (next.js: 7ms, application-code: 1496ms)
+[search-news] Query: "Angola colonial history" | tokens: [angola, colonial, history] | Category: all | Sources: 58
+[search-news] Found 5 results (57 primary, 72 secondary)
+ POST /api/search-news 200 in 1147ms (next.js: 7ms, application-code: 1140ms)
+[search-news] Query: "African architecture innovation" | tokens: [african, architecture, innovation] | Category: all | Sources: 46
+[search-news] Found 5 results (125 primary, 11 secondary)
+ POST /api/search-news 200 in 1161ms (next.js: 9ms, application-code: 1152ms)
+[search-news] Query: "Nelson Mandela biography" | tokens: [nelson, mandela, biography] | Category: all | Sources: 46
+[search-news] Found 5 results (11 primary, 0 secondary)
+ POST /api/search-news 200 in 2.7s (next.js: 4ms, application-code: 2.7s)
+[search-news] Query: "African politics analysis" | tokens: [african, politics, analysis] | Category: all | Sources: 46
+[search-news] Found 5 results (152 primary, 15 secondary)
+ POST /api/search-news 200 in 1001ms (next.js: 4ms, application-code: 997ms)
+[search-news] Query: "Nigeria politics history" | tokens: [nigeria, politics, history] | Category: all | Sources: 58
+[search-news] Found 5 results (32 primary, 195 secondary)
+ POST /api/search-news 200 in 1699ms (next.js: 6ms, application-code: 1693ms)
+[search-news] Query: "Kenya culture arts" | tokens: [kenya, culture, arts] | Category: all | Sources: 46
+[search-news] Found 5 results (46 primary, 2 secondary)
+ POST /api/search-news 200 in 967ms (next.js: 6ms, application-code: 961ms)
+ GET / 200 in 772ms (next.js: 5ms, application-code: 766ms)
+[search-news] Query: "african music" | tokens: [african, music] | Category: culture-arts | Sources: 4
+[search-news] Found 5 results (113 primary, 0 secondary)
+ POST /api/search-news 200 in 5.3s (next.js: 5ms, application-code: 5.3s)
+ GET / 200 in 287ms (next.js: 235ms, application-code: 53ms)
+ GET / 200 in 48ms (next.js: 9ms, application-code: 38ms)
+○ Compiling /api/search-news ...
+[search-news] Query: "The Oil Discovery in Oloibiri in nigeri  "The Oil Curse" - Explore the impact of oil discovery on a small community and the struggles they face in balancing economic growth with environmental sustainability in nigeria" | tokens: [oil, discovery, oloibiri, nigeri, oil, curse, explore, impact, oil, discovery, small, community, struggles, face, balancing, economic, growth, environmental, sustainability, nigeria] | Category: all | Sources: 37
+ GET / 200 in 166ms (next.js: 105ms, application-code: 61ms)
+[search-news] Found 8 results (13 primary, 0 secondary)
+ POST /api/search-news 200 in 6.9s (next.js: 4.8s, application-code: 2.1s)
+○ Compiling /api/generate-content ...
+ POST /api/generate-content 200 in 4.4s (next.js: 4.4s, application-code: 38ms)
+ GET / 200 in 46s (next.js: 45s, application-code: 1583ms)
+ GET / 200 in 788ms (next.js: 7ms, application-code: 781ms)
+[?25h

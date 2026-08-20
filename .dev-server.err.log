@@ -1,0 +1,248 @@
+npm warn Unknown project config "node-linker". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[browser] In HTML, <button> cannot be a descendant of <button>.
+This will cause a hydration error.
+
+  ...
+    <div data-slot="card" className="text-card-...">
+      <CardHeader>
+      <CardContent className="space-y-2">
+        <div data-slot="card-content" className="px-6 space...">
+          <div>
+          <div className="border-t b...">
+            <ScrollArea className="max-h-[200...">
+              <ScrollArea data-slot="scroll-area" className="relative m...">
+                <ScrollAreaProvider scope={undefined} type="hover" dir="ltr" scrollHideDelay={600} scrollArea={null} ...>
+                  <Primitive.div dir="ltr" data-slot="scroll-area" className="relative m..." ref={function} ...>
+                    <div dir="ltr" data-slot="scroll-area" className="relative m..." style={{position:"...", ...}} ...>
+                      <ScrollAreaViewport data-slot="scroll-are..." className="focus-visi...">
+                        <ScrollAreaViewportStyle>
+                        <Primitive.div data-radix-scroll-area-viewport="" data-slot="scroll-are..." ...>
+                          <div data-radix-scroll-area-viewport="" data-slot="scroll-are..." className="focus-visi..." ...>
+                            <div ref={function bound dispatchSetState} style={{minWidth:"...", ...}}>
+                              <div className="mb-1">
+>                               <button
+>                                 type="button"
+>                                 onClick={function onClick}
+>                                 className="w-full flex items-center gap-2 px-2 py-1 rounded-md hover:bg-gray-50 tran..."
+>                               >
+                                  ...
+                                    <CheckboxTrigger data-slot="checkbox" className="peer dark:..." ref={null} ...>
+                                      <Primitive.button type="button" role="checkbox" aria-checked={true} ...>
+>                                       <button
+>                                         type="button"
+>                                         role="checkbox"
+>                                         aria-checked={true}
+>                                         aria-required={undefined}
+>                                         data-state="checked"
+>                                         data-disabled={undefined}
+>                                         disabled={undefined}
+>                                         value="on"
+>                                         data-slot="checkbox"
+>                                         className="peer dark:bg-input/30 data-[state=checked]:bg-primary data-[state..."
+>                                         onKeyDown={function handleEvent}
+>                                         onClick={function handleEvent}
+>                                         ref={function}
+>                                       >
+                                    ...
+                                  ...
+                                ...
+                              ...
+                      ...
+ 
+[browser] <button> cannot contain a nested <button>.
+See this log for the ancestor stack trace. 
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⨯ ReferenceError: NewspaperIcon is not defined
+    at ArticleDialog (src\components\article-dialog.tsx:70:16)
+  68 |           <div className="flex items-center gap-2 mb-1">
+  69 |             <span className="p-1.5 rounded-lg bg-gradient-to-br from-amber-500 to-emerald-500 shadow-sm">
+> 70 |               <NewspaperIcon className="size-4 text-white" />
+     |                ^
+  71 |             </span>
+  72 |             <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-600">
+  73 |               Full Article {
+  digest: '274794024'
+}
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[browser] Uncaught SyntaxError: Invalid or unexpected token
+SyntaxError: Invalid or unexpected token
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⨯ ReferenceError: NewspaperIcon is not defined
+    at ArticleDialog (src\components\article-dialog.tsx:70:16)
+  68 |           <div className="flex items-center gap-2 mb-1">
+  69 |             <span className="p-1.5 rounded-lg bg-gradient-to-br from-amber-500 to-emerald-500 shadow-sm">
+> 70 |               <NewspaperIcon className="size-4 text-white" />
+     |                ^
+  71 |             </span>
+  72 |             <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-600">
+  73 |               Full Article {
+  digest: '274794024'
+}
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[browser] Uncaught ChunkLoadError: Loading chunk app/page failed.
+(missing: http://localhost:3000/_next/static/chunks/app/page.js)
+[browser] Uncaught ReferenceError: NewspaperIcon is not defined
+    at ArticleDialog (src\components\article-dialog.tsx:70:16)
+    at AfriPulsePage (src\app\page.tsx:765:7)
+  68 |           <div className="flex items-center gap-2 mb-1">
+  69 |             <span className="p-1.5 rounded-lg bg-gradient-to-br from-amber-500 to-emerald-500 shadow-sm">
+> 70 |               <NewspaperIcon className="size-4 text-white" />
+     |                ^
+  71 |             </span>
+  72 |             <span className="text-[11px] font-semibold uppercase tracking-wider text-amber-600">
+  73 |               Full Article
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+⚠ Unsupported metadata themeColor is configured in metadata export in /. Please move it to viewport export instead.
+Read more: https://nextjs.org/docs/app/api-reference/functions/generate-viewport
+[browser] In HTML, <button> cannot be a descendant of <button>.
+This will cause a hydration error.
+
+  ...
+    <div data-slot="card" className="text-card-...">
+      <CardHeader>
+      <CardContent className="space-y-2">
+        <div data-slot="card-content" className="px-6 space...">
+          <div>
+          <div className="border-t b...">
+            <ScrollArea className="max-h-[200...">
+              <ScrollArea data-slot="scroll-area" className="relative m...">
+                <ScrollAreaProvider scope={undefined} type="hover" dir="ltr" scrollHideDelay={600} scrollArea={null} ...>
+                  <Primitive.div dir="ltr" data-slot="scroll-area" className="relative m..." ref={function} ...>
+                    <div dir="ltr" data-slot="scroll-area" className="relative m..." style={{position:"...", ...}} ...>
+                      <ScrollAreaViewport data-slot="scroll-are..." className="focus-visi...">
+                        <ScrollAreaViewportStyle>
+                        <Primitive.div data-radix-scroll-area-viewport="" data-slot="scroll-are..." ...>
+                          <div data-radix-scroll-area-viewport="" data-slot="scroll-are..." className="focus-visi..." ...>
+                            <div ref={function bound dispatchSetState} style={{minWidth:"...", ...}}>
+                              <div className="mb-1">
+>                               <button
+>                                 type="button"
+>                                 onClick={function onClick}
+>                                 className="w-full flex items-center gap-2 px-2 py-1 rounded-md hover:bg-gray-50 tran..."
+>                               >
+                                  ...
+                                    <CheckboxTrigger data-slot="checkbox" className="peer dark:..." ref={null} ...>
+                                      <Primitive.button type="button" role="checkbox" aria-checked={true} ...>
+>                                       <button
+>                                         type="button"
+>                                         role="checkbox"
+>                                         aria-checked={true}
+>                                         aria-required={undefined}
+>                                         data-state="checked"
+>                                         data-disabled={undefined}
+>                                         disabled={undefined}
+>                                         value="on"
+>                                         data-slot="checkbox"
+>                                         className="peer dark:bg-input/30 data-[state=checked]:bg-primary data-[state..."
+>                                         onKeyDown={function handleEvent}
+>                                         onClick={function handleEvent}
+>                                         ref={function}
+>                                       >
+                                    ...
+                                  ...
+                                ...
+                              ...
+                      ...
+ 
+[browser] <button> cannot contain a nested <button>.
+See this log for the ancestor stack trace. 
+⨯ ./src/app/api/search-news/route.ts
+Error:   x Expected a semicolon
+     ,-[H:\code\afripluse\src\app\api\search-news\route.ts:484:1]
+ 481 |     }
+ 482 | 
+ 483 |     // Which sources actually contributed
+ 484 |     const contributedSources = [...new Set(results.map((r) => r.source))];
+     :     ^
+ 485 | 
+ 486 |     console.log(`[search-news] Found ${results.length} results (${primaryResults.length} primary, ${secondaryResults.length} secondary)`);
+     `----
+  x Expected a semicolon
+     ,-[H:\code\afripluse\src\app\api\search-news\route.ts:497:1]
+ 494 |       primaryCount: primaryResults.length,
+ 495 |       results,
+ 496 |     });
+ 497 |   } catch (error) {
+     :     ^^^^^
+ 498 |     console.error('Search news error:', error);
+ 499 |     return NextResponse.json(
+ 500 |       { success: false, error: error instanceof Error ? error.message : 'Failed to search news' },
+     `----
+  x Return statement is not allowed here
+     ,-[H:\code\afripluse\src\app\api\search-news\route.ts:499:1]
+ 496 |         });
+ 497 |       } catch (error) {
+ 498 |         console.error('Search news error:', error);
+ 499 | ,->     return NextResponse.json(
+ 500 | |         { success: false, error: error instanceof Error ? error.message : 'Failed to search news' },
+ 501 | |         { status: 500 }
+ 502 | `->     );
+ 503 |       }
+ 504 |     }
+     `----
+  x Expression expected
+     ,-[H:\code\afripluse\src\app\api\search-news\route.ts:504:1]
+ 501 |       { status: 500 }
+ 502 |     );
+ 503 |   }
+ 504 | }
+     : ^
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/app/api/search-news/route.ts
